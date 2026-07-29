@@ -1,1 +1,1 @@
-# Machine-Leanring-Zoomcamp-Homework
+# Machine-Learning-Zoomcamp-Homework
